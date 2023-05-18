@@ -18,7 +18,7 @@ experimentsAPI('tag_name', '{args}');
 }
 ```
 
-### Experiment Rollour
+### Experiment Rollout
 
 **Description:** See Discord's features availability & requirements.
 
